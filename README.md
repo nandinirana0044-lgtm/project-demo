@@ -1,4 +1,4 @@
 # project-demo
 this is my first git repository
 <br>
-author- nandini rana
+author- nandini (student)
